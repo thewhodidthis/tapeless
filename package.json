@@ -16,7 +16,7 @@
   "type": "module",
   "exports": {
     ".": "./main.js",
-    "likewise": "./likewise.js",
-    "tapeling": "./tapeling.js"
+    "./likewise": "./likewise.js",
+    "./tapeling": "./tapeling.js"
   }
 }
